@@ -70,3 +70,5 @@ Esta API es una demostración local, no un sistema autenticado de producción. N
 - No se define una máquina de estados más restrictiva: el contrato enumera los estados aceptados, pero no prohíbe transiciones entre ellos.
 - El contrato no define el comportamiento de un `PATCH` que envía el estado que el ticket ya tiene. Debe resolverse antes de fijar una prueba para ese caso; no cambia los criterios anteriores.
 - El contrato no fija el tipo de `id`, el formato completo de las respuestas de error ni las columnas de `audit`. La implementación debe definirlos sin contradecir los requisitos anteriores y sin almacenar PII.
+
+Estado: aprobada para el laboratorio
